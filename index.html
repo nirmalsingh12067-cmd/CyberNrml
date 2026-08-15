@@ -1,14 +1,109 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>CyberNRML</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            background: #070b14;
+            color: white;
+            font-family: Arial, sans-serif;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            padding: 20px;
+        }
+
+        .card {
+            width: 100%;
+            max-width: 700px;
+
+            background: #101827;
+            border: 1px solid #26344d;
+            border-radius: 24px;
+
+            padding: 40px;
+
+            text-align: center;
+
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+        }
+
+        .logo {
+            font-size: 60px;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        p {
+            color: #9ca9bd;
+            font-size: 18px;
+            line-height: 1.6;
+        }
+
+        .status {
+            display: inline-block;
+
+            margin-top: 25px;
+            padding: 10px 18px;
+
+            border-radius: 50px;
+
+            background: #14251d;
+            color: #67e8a5;
+
+            font-size: 14px;
+        }
+
+        @media (max-width: 600px) {
+            .card {
+                padding: 30px 20px;
+            }
+
+            h1 {
+                font-size: 32px;
+            }
+
+            .logo {
+                font-size: 48px;
+            }
+        }
+    </style>
 </head>
 
 <body>
 
-    <h1>Welcome to CyberNRML 🔐</h1>
+    <div class="card">
 
-    <p>My personal cybersecurity command center.</p>
+        <div class="logo">🛡️</div>
+
+        <h1>CyberNRML</h1>
+
+        <p>
+            My personal cybersecurity command center.
+        </p>
+
+        <div class="status">
+            ● SYSTEM ONLINE
+        </div>
+
+    </div>
 
 </body>
 </html>
