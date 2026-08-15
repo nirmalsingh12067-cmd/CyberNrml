@@ -106,6 +106,55 @@
                 font-size: 48px;
             }
         }
+        #dashboard {
+    display: none;
+    width: 100%;
+    max-width: 800px;
+}
+
+#dashboard h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.dashboard-text {
+    color: #9ca9bd;
+    margin-bottom: 25px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.dashboard-card {
+    background: #101827;
+    border: 1px solid #26344d;
+    border-radius: 18px;
+    padding: 25px;
+    font-size: 30px;
+}
+
+.dashboard-card h3 {
+    font-size: 20px;
+    margin: 12px 0 8px;
+}
+
+.dashboard-card p {
+    font-size: 14px;
+}
+
+@media (max-width: 600px) {
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    #dashboard h2 {
+        font-size: 26px;
+    }
+}
     </style>
 </head>
 
@@ -130,12 +179,51 @@
         </button>
 
     </div>
+    <div id="dashboard">
+
+    <h2>Welcome to CyberVault 🛡️</h2>
+
+    <p class="dashboard-text">
+        Your personal cybersecurity command center.
+    </p>
+
+    <div class="grid">
+
+        <div class="dashboard-card">
+            🧠
+            <h3>Skills</h3>
+            <p>Track your cybersecurity skills.</p>
+        </div>
+
+        <div class="dashboard-card">
+            🧪
+            <h3>Labs</h3>
+            <p>Track your practical labs.</p>
+        </div>
+
+        <div class="dashboard-card">
+            🏆
+            <h3>Achievements</h3>
+            <p>Store your achievements.</p>
+        </div>
+
+        <div class="dashboard-card">
+            📚
+            <h3>Learning</h3>
+            <p>Track your learning journey.</p>
+        </div>
+
+    </div>
+
+    </div>
 
     <script>
 
         function enterVault() {
 
-            alert("🔐 Welcome to CyberVault OS!");
+    document.querySelector(".card").style.display = "none";
+
+    document.getElementById("dashboard").style.display = "block";
 
         }
 
